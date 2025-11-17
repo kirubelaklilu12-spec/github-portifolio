@@ -1,0 +1,55 @@
+/* General styling */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #e0f7fa, #cce7ff); /* Light blue gradient */
+    color: #222;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #2196f3, #0d47a1); /* Blue gradient */
+    color: white;
+    padding: 50px;
+    text-align: center;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Section style */
+section {
+    background: white;
+    padding: 25px;
+    margin: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #1976d2; /* Darker blue */
+}
+
+/* Hobbies list */
+section ul li {
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, #0d47a1, #2196f3); /* Dark-to-light blue gradient */
+    padding: 12px;
+    text-align: center;
+    color: white;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
